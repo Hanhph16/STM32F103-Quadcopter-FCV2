@@ -19,6 +19,7 @@
 !01_Firmware/FCV2/Core/Inc/services/*
 
 !01_Firmware/FCV2/Core/Src/
+!01_Firmware/FCV2/Core/Src/main.c
 !01_Firmware/FCV2/Core/Src/app/
 !01_Firmware/FCV2/Core/Src/app/*
 !01_Firmware/FCV2/Core/Src/drivers/
